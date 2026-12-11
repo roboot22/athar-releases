@@ -5,6 +5,7 @@ the version, the build number, the size and the checksum.
 
 | Version | versionCode | Size (bytes) | sha256 | Published |
 | --- | --- | --- | --- | --- |
+| 0.8.2 | 14 | 23858167 | `d57aaa685a8652d816182768e19163778831f2403d933b60c2d479043ff1b4d8` | 11 Dec 2026 |
 | 0.8.1 | 13 | 23858167 | `44fb87bbf30216cec416b094c4f8b22f725cb5bfbc773b9d0388a4a2baa59560` | 11 Dec 2026 |
 | 0.8.0 | 12 | — | — | 11 Dec 2026 |
 
