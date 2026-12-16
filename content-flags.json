@@ -1,9 +1,19 @@
 {
  "schemaVersion": "1.0.0",
- "generatedAt": "2026-12-16T20:26:53+02:00",
+ "generatedAt": "2026-12-16T20:42:00+02:00",
  "doc": "قائمة تعطيل عن بُعد لمحتوى أثَر. يقرأها التطبيقان (Android وFlutter) ويخفي أي مادة حالتها disabled. التعديل لا يحتاج بناءً جديدًا.",
  "minAppSupport": {
   "readFrom": "0.0.0"
  },
- "items": []
+ "items": [
+  {
+   "id": "hadithapi:bukhari:1",
+   "kind": "tafsir",
+   "status": "disabled",
+   "reason": "اختبار مسار التعطيل — يُزال فورًا",
+   "at": "2026-12-16T20:42:00+02:00",
+   "scope": "item",
+   "replacementId": null
+  }
+ ]
 }
