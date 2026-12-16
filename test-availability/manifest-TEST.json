@@ -1,0 +1,8 @@
+{
+  "version": 9001,
+  "generatedAt": "2026-12-16",
+  "note": "TEST ONLY — بيان اختبار للتحقق من احترام السحب المركزي. ليس بيانًا إنتاجيًا.",
+  "items": [
+    {"id": "pack:tafsir-qurtubi", "status": "withdrawn", "reason": "اختبار: سحب مركزي"}
+  ]
+}
